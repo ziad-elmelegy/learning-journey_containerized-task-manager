@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Docker Task Manager</title>
+    <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+
+    <main class="container">
+        <header>
+            <h1>Docker Task Manager</h1>
+            <p>Manage your tasks with a containerized application.</p>
+        </header>
+
+        <section class="task-form">
+            <input type="text" id="title" placeholder="Task title">
+            <input type="text" id="description" placeholder="Description">
+            <button id="add-task">Add Task</button>
+        </section>
+
+        <section class="stats">
+            <span id="task-count">0 Tasks</span>
+            <span id="completed-count">0 Completed</span>
+        </section>
+
+        <section id="tasks-container"></section>
+
+        <p id="message"></p>
+    </main>
+
+    <script src="/assets/app.js"></script>
+</body>
+</html>
